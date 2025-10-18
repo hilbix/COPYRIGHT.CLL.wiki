@@ -112,6 +112,22 @@ Very simple, isn't it?
 > Note that this is not the Author's problem.  It is the problem of the Verwerter (like a publishing house) here.
 > So if the Verwerter does something wrong, he is responsible for all damages, to the seller, the buyer and the Author!
 
+### CLL gives you a "limited" Verwertungsrecht
+
+> The only limit is:  Do not add a Copyright.  Everything else is allowed.
+
 The interesting part here is, that **the CLL implies such a "Verwertungsrecht" for you, as it states, that your copy is Public Domain and unencumbered by a Copyright**!
 
-As long as you obey to the CLL (this is: Do not add a Copyright) you even have all "Verwertungsrechte" (right to do with it whatever you want).  Not only for your copy, but for copyies of your copy.  And this right cannot be taken away from you (not even by me, the Author), as it already is handed out properly to you.  This even applies if you do not know the nature of the copy is CLLed.
+As long as you obey to the CLL (this is: Do not add a Copyright) you even have all "Verwertungsrechte" (right to do with it whatever you want).  Not only for your copy, but for copyies of your copy.  And this right cannot be taken away from you (not even by me, the Author), as it already is handed out properly to you.
+
+Note that this Verwertungsrecht even applies, if you do not know the nature of your copy being CLLed!
+
+**Again to stress it:**
+
+- You do not need to be informed about the will of the Author.
+- All you need to do is to comply to the will of the Author.
+- So the only way to not to comply to my will is to add a Copyright on top of what I did.
+- Everything else is ok for me.  Everything.  Even if you weaponize it or use it to extinct the whole Universe.
+- Just go for it.  But without Copyright!
+
+Thanks!
