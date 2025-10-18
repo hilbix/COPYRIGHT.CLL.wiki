@@ -131,3 +131,8 @@ Note that this Verwertungsrecht even applies, if you do not know the nature of y
 - Just go for it.  But without Copyright!
 
 Thanks!
+
+# Author's note
+
+This Works is placed under the terms of the Copyright Less License,  
+see file COPYRIGHT.CLL.  USE AT OWN RISK, ABSOLUTELY NO WARRANTY.
