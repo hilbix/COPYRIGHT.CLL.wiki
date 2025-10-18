@@ -68,7 +68,7 @@ Period.  It is that simple.  It is not simple, what this means.  But it is simpl
 - Period.
 - Except from this single thing you are allowed to do with it whatever you want!
 
-This means, that if you change it or combine it with something covered in a Copyright, you need to excempt everything from me from this Copyright.  **Hence keep these parts in the Public Domain.**
+This means, that if you change it or combine it with something covered in a Copyright, you need to excempt everything from me from this Copyright.  **Hence keep my parts in the Public Domain.**
 
 To reduce confusion to others, you must do this exclusion prominently.  Because **if you mislead others in thinking, you covered something with your Copyright is against my will** and hence you have broken my Urheberrecht!  Which means, **others can sue you for penalties if you did so**.  They do not need to contact me, as my will is clearly stated already.  Because of the second nature of how "Copyright" is implemented in Germany.
 
